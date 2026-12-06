@@ -8,3 +8,6 @@ playwright-report
 test-results
 node_modules
 
+
+# vendored third-party skills
+.claude/skills/
