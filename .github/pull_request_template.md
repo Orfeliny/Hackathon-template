@@ -1,4 +1,4 @@
-Closes #
+Closes # (gdy jest issue)
 
 ## Podsumowanie
 

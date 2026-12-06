@@ -30,7 +30,7 @@ Jedno zadanie to jedno issue, jedna gałąź, jeden PR.
 
 5. **Uruchom `npm run verify`** i popraw wszystko, co czerwone. Podaj prawdziwy wynik, a jeśli
    czegoś nie dało się uruchomić, napisz to wprost.
-6. **Otwórz PR** z `Closes #<nr>` w opisie, po rebase na `origin/main`:
+6. **Otwórz PR** z `Closes #<nr>` w opisie (gdy jest issue), po rebase na `origin/main`:
 
    ```bash
    git fetch origin && git rebase origin/main
@@ -64,7 +64,7 @@ gh pr view --comments                             # uwagi recenzentów
 
 ## Nazwy gałęzi
 
-`feat|fix|chore/<nr>-<slug>`, gdzie `<nr>` to numer issue, a `<slug>` to krótki opis małymi
+`feat|fix|chore/<nr>-<slug>`, gdzie `<nr>` to numer issue (zalecany, bez issue pomiń go), a `<slug>` to krótki opis małymi
 literami z myślnikami: `feat/12-login`, `fix/31-notes-empty-state`. Gałęzie lane (`lane:new`) są
 zawsze `feat/<nr>-<slug>`. PR dla pliku wspólnego dostaje gałąź `chore/<nr>-contract-<slug>` i tytuł
 `feat(contract): …`.

@@ -42,7 +42,7 @@ Przykład: `feat(notes): add summarize button`. Zmiana pliku wspólnego dostaje 
 2. Pracuj na gałęzi, commituj małymi krokami.
 3. `git fetch && git rebase origin/main`, a potem `npm run verify`. Obejmuje on `format:check`,
    `lint`, `typecheck`, `test:coverage`, `build` i `test:e2e`. To ten sam zestaw, który odpala CI.
-4. Jeszcze raz `npm run overlap`, potem otwórz PR. Treść PR zawiera `Closes #<nr>`, krótkie
+4. Jeszcze raz `npm run overlap`, potem otwórz PR. Treść PR zawiera `Closes #<nr>` (gdy jest issue), krótkie
    podsumowanie i opis, jak to przetestowano. Użyj szablonu PR.
 5. Poczekaj na zielony check `gate`, uzyskaj recenzję (niżej) i scal PR (jeśli repo jest w organizacji i kolejka jest włączona, przez kolejkę).
 
